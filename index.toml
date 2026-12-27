@@ -977,14 +977,6 @@ file = "config/cristellib/underground_villages/structure_toggle_config.json5"
 hash = "acd5c39977e52d720d49cefdb1f0677dfe3b1f6a6ee6e8922d66ee9641150faf"
 
 [[files]]
-file = "config/cristellib/watching/structure_placement_config.json5"
-hash = "57963275d45ab54f9c014c1e430a87a9744f078f01a1937a2fdd9728f55dee64"
-
-[[files]]
-file = "config/cristellib/watching/structure_toggle_config.json5"
-hash = "1c35ae14f664abe964eeb984da4bb529314bf513b7c8f49e5ae3b98a836263ed"
-
-[[files]]
 file = "config/cristellib/witcher_rpg/structure_placement_config.json5"
 hash = "78b8b1f11cf0acbf3e454999ab8da8e1fbae7e71862c610fd232fbaba9433a37"
 
@@ -3389,10 +3381,6 @@ file = "local/crash_assistant/mod_data_cache_v3/ForgeConfigAPIPort-v21.1.6-1.21.
 hash = "7313fe5173b39bd7cc62cae005318ab72c92076e21bd2e471538a45cd2e5d141"
 
 [[files]]
-file = "local/crash_assistant/mod_data_cache_v3/From-The-Fog-1.21-1.21.1-v1.9.4-Forge-Fabric.jar.mod_data.json"
-hash = "a293d2f862c5f7a9ebef9a45fdb936f8971d3bcef348b0c939e519e2fdfc12e3"
-
-[[files]]
 file = "local/crash_assistant/mod_data_cache_v3/HorseBuff-1.21-2.1.8.jar.mod_data.json"
 hash = "618766ba164261f9554e6cd2a3ee0b9218407e7458faf50d8edde679d1dd4471"
 
@@ -4466,11 +4454,6 @@ metafile = true
 [[files]]
 file = "mods/friends-and-foes.pw.toml"
 hash = "3e10c4ccc728754b6ddd123aa4080ca8b749eb1c5fe8417057bebb06960f6da6"
-metafile = true
-
-[[files]]
-file = "mods/from-the-fog.pw.toml"
-hash = "5b2df172938ecded132142aa3d1d8e923b3c037ed893ec933706601a1f5dcc73"
 metafile = true
 
 [[files]]
