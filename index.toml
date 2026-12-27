@@ -3897,10 +3897,6 @@ file = "local/crash_assistant/mod_data_cache_v3/runes-fabric-1.2.1+1.21.1.jar.mo
 hash = "2569fbd1681a05fa5a3dd6c15956114f45cf92ddde97f826eed0f3d44c1538b9"
 
 [[files]]
-file = "local/crash_assistant/mod_data_cache_v3/servershop-1.5.0.jar.mod_data.json"
-hash = "04670b34d9897e0fd506a9cdbad321dc4c75d5846cd57a2d30758bc2588a1bab"
-
-[[files]]
 file = "local/crash_assistant/mod_data_cache_v3/simple-modpack-update-checker-2.0.0.jar.mod_data.json"
 hash = "d1aa49c08cfde3d5d8ee7316e2b3a95965862b94d5655273ab133d8b86ab0843"
 
@@ -4729,6 +4725,10 @@ hash = "6ad3a07f305436daf07308665c39afa809d89c7c2f7ca4f2cc73160d51553b37"
 metafile = true
 
 [[files]]
+file = "mods/neas-shop-0.1.1.jar"
+hash = "053cb1a859ffe74c6e9f4fcdb966827996d8e503d66ad7a0ecc7ec869dbc13d9"
+
+[[files]]
 file = "mods/nightlights.pw.toml"
 hash = "6c45ffb0897d0bf82bec86b0966284149aaa89d7b522ac4902dc988ba22bf306"
 metafile = true
@@ -4826,10 +4826,6 @@ metafile = true
 file = "mods/rune-crafting.pw.toml"
 hash = "d6b026804b9667f1d58cfb391319d352ae4eda535618d2c5e8a37e4d6a9b7ed3"
 metafile = true
-
-[[files]]
-file = "mods/servershop-1.5.0.jar"
-hash = "8c0b60f3547ca48de02558585538d48aec88dff6ae87455871641d540db6d513"
 
 [[files]]
 file = "mods/simple-voice-chat.pw.toml"
