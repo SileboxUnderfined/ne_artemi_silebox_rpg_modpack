@@ -4696,8 +4696,8 @@ hash = "6ad3a07f305436daf07308665c39afa809d89c7c2f7ca4f2cc73160d51553b37"
 metafile = true
 
 [[files]]
-file = "mods/neas-shop-0.2.0.jar"
-hash = "302644fb4510fa35c49ca36b5c2388e82798aa86cda714e838a27c11ec5a9325"
+file = "mods/neas-shop-0.2.1.jar"
+hash = "af10f226b25ed55554a23d73243c6321f07524290e45044504817e1733700a99"
 
 [[files]]
 file = "mods/nightlights.pw.toml"
