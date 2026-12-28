@@ -993,10 +993,6 @@ file = "config/crowdin.txt"
 hash = "fadbd1094e4079597c631b59da43ea2e315aa610c47282045384e888894ecc41"
 
 [[files]]
-file = "config/distantfriends.toml"
-hash = "33d4d22ab2d140a44f03f44df0fcc78e285a11fe6324d45c13dcb4108db7a9d7"
-
-[[files]]
 file = "config/do_a_barrel_roll-client.json"
 hash = "22d6678a60c101e625f1eeea6179f08e9063bf4b0523372482956d0c283c5964"
 
@@ -3353,10 +3349,6 @@ file = "local/crash_assistant/mod_data_cache_v3/DiagonalWalls-v21.1.2-1.21.1-Fab
 hash = "f3b219f554f10c7633bb059a339ebc0a5f9974a6288f2471253211e04f0fa83f"
 
 [[files]]
-file = "local/crash_assistant/mod_data_cache_v3/DistantFriends-fabric-1.21.1-0.9.5.jar.mod_data.json"
-hash = "ac829fb9e8db012f04faec85f41c49e499a1e8b934bfa689b91995e0be85b232"
-
-[[files]]
 file = "local/crash_assistant/mod_data_cache_v3/DistantHorizons-2.4.5-b-1.21.1-fabric-neoforge.jar.mod_data.json"
 hash = "9b91f47a0775a690b9d08ede0ed10f1c975e30b5386599cbb059df7e33bc2254"
 
@@ -3651,10 +3643,6 @@ hash = "cf8090b0339f9a2117a1d55b7bb7e6aab4a012a4d97c30c59d8cf0620012746e"
 [[files]]
 file = "local/crash_assistant/mod_data_cache_v3/expandedstorage-fabric-1.21.1-14.1.6.jar.mod_data.json"
 hash = "892493674a1f2e5f3835f9074b2c24a52e2dcefa37ec96ae0247c8f97ae3482e"
-
-[[files]]
-file = "local/crash_assistant/mod_data_cache_v3/fabric-api-0.116.9+1.21.1.jar.mod_data.json"
-hash = "2f0d5ef1550832c1ed304c192d14569daf25fcf71cc4d39b529fa687425d77d0"
 
 [[files]]
 file = "local/crash_assistant/mod_data_cache_v3/fabric-language-kotlin-1.13.8+kotlin.2.3.0.jar.mod_data.json"
@@ -4049,10 +4037,6 @@ file = "mods/Axiom-5.2.1-for-MC1.21.1.jar"
 hash = "729facd94ea24667cdaa6daba13d62b9f6c5d9ea34795afbbbb11c3bd7c17336"
 
 [[files]]
-file = "mods/DistantFriends-fabric-1.21.1-0.9.5.jar"
-hash = "4d9b12d2bbe2535f7ebd14fc441728ca2b701be97b90e76bc59229046e44cc48"
-
-[[files]]
 file = "mods/HorseBuff-1.21-2.1.8.jar"
 hash = "0937f1acf2b996084257a3edecdeff38ba72695bd4b0fc7de186456752bf995f"
 
@@ -4390,7 +4374,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "cd98ddb3d38d3402b89ab669d423dbc199d70c4d655eaea615add89c30b95241"
+hash = "12dc6647e9c7b969a294b381a3d2a64feb7824e3f775db816f8db1249f8ed7c0"
 metafile = true
 
 [[files]]
@@ -4475,6 +4459,10 @@ metafile = true
 file = "mods/golem-overhaul.pw.toml"
 hash = "567bdf0220959466b6fe05e0bb3a29da413b0613a3a179275f771a436b82933f"
 metafile = true
+
+[[files]]
+file = "mods/herobrine-boss-0.1.11.jar"
+hash = "6a68fcf1082fb2496511a2cb2c2bb49160e9e8d055891cb725efe3428a6bb302"
 
 [[files]]
 file = "mods/illager-invasion.pw.toml"
