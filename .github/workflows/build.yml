@@ -27,6 +27,6 @@ jobs:
           body: |
             Автоматическая сборка модпака. Обновлено: ${{ github.event.head_commit.timestamp }}
 
-            NEAS Snow is based on [Complementary Reimagined by EminGT and Complementary Development](https://www.complementary.dev/). Shaders are off by default.
+            Winter Reimagined is based on [Complementary Reimagined by EminGT and Complementary Development](https://www.complementary.dev/). Shaders are off by default.
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = ".github/workflows/build.yml"
-hash = "e8a00e16127447fade491f9277fff6d388f0386f4e4b65d37c36704562da3b6e"
+hash = "9e821d326948cf8c3811fefd4097d14358a2a4dece8296f92cb3764629bcc0e1"
 
 [[files]]
 file = ".mixin.out/class/net/minecraft/class_1291.class"
@@ -1262,7 +1262,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "e8378f4c6ac6e39711097af64316160d6e6a7c0ed55d3da15592de43bfca928e"
+hash = "39965cdc687b6b705dc380ba3df42ba94bc51ba108149fd96c511ff05a16d815"
 
 [[files]]
 file = "config/item-restrictions-common.yaml"
@@ -5030,7 +5030,7 @@ hash = "d3001ed18084f72bdddebc6a6f8d2f389293eb57efe798f30645428e2116b8cf"
 
 [[files]]
 file = "README.md"
-hash = "461e11ed40569540ed2555f0fe87ef7bef9eb18fc639dc4159dc9733eb8223ff"
+hash = "12f9afffa0e4a08f814d632526160d9b6812ccc6dda7c398c557b6f08f2779dd"
 
 [[files]]
 file = "resourcepacks/Compact Font.zip"
@@ -5122,11 +5122,11 @@ file = "shaderpacks/Eclipse.zip.txt"
 hash = "22216a815b6dd9a691e426d2ee12668859d68eb0514906011974b3eca2098106"
 
 [[files]]
-file = "shaderpacks/NEAS Snow.zip"
-hash = "0f9326e4fcd98c08b597bca9f22037a9863160c55770560d2bcc4833e3bd4b37"
+file = "shaderpacks/Winter Reimagined.zip"
+hash = "17dfac0cb679e468c931698b08983392ce6e50a6c91dfeacdf99d4f7d0639870"
 
 [[files]]
-file = "shaderpacks/NEAS Snow.zip.txt"
+file = "shaderpacks/Winter Reimagined.zip.txt"
 hash = "5cbf9bcb6f3fbb1753c37322b2215ddb11ff547c0f538dac3806d97dbdc6cf76"
 
 [[files]]
