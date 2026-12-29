@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = ".github/workflows/build.yml"
-hash = "97d0038ce0525dc289d7de601cb5e4a764ce804471042664e7826bb4c673faa5"
+hash = "e8a00e16127447fade491f9277fff6d388f0386f4e4b65d37c36704562da3b6e"
 
 [[files]]
 file = ".mixin.out/class/net/minecraft/class_1291.class"
@@ -1262,7 +1262,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "1af034a317f88b126f8ccd73740a5ebeaf22cbaf574313bb5d2efc91793c205a"
+hash = "e8378f4c6ac6e39711097af64316160d6e6a7c0ed55d3da15592de43bfca928e"
 
 [[files]]
 file = "config/item-restrictions-common.yaml"
@@ -5022,11 +5022,15 @@ hash = "3199c7c7d167a721326feea403bbf98fa0599ecf9e5875ba83efeabb93a6cbbb"
 
 [[files]]
 file = "options.txt"
-hash = "50e56929b83433b6f4605580b624919efa6a34982a90b1a758863b00c1b23d13"
+hash = "7aaff16d9fac75f8f2d3ba0dae05d71088e33fdf8b9a61a55d8f81c1a92d179c"
 
 [[files]]
 file = "polymer/resource_pack.zip"
 hash = "d3001ed18084f72bdddebc6a6f8d2f389293eb57efe798f30645428e2116b8cf"
+
+[[files]]
+file = "README.md"
+hash = "461e11ed40569540ed2555f0fe87ef7bef9eb18fc639dc4159dc9733eb8223ff"
 
 [[files]]
 file = "resourcepacks/Compact Font.zip"
@@ -5097,18 +5101,9 @@ hash = "1cc27f5b9dfe2a8cd3b8d43df0466b8086300e7cbd516785daf8910cee502f6e"
 metafile = true
 
 [[files]]
-file = "resourcepacks/unobtrusive-weather.pw.toml"
-hash = "d3c80b245fcacae2690e81acb24ee6e8edb5a709a4b1bdcae45cded5149adf91"
-metafile = true
-
-[[files]]
 file = "resourcepacks/vanilla-mashup-pbr.pw.toml"
 hash = "c2acbd7bf2fb68de4217c78589a4300c400d4b63310069a75954d48defca5799"
 metafile = true
-
-[[files]]
-file = "resourcepacks/§9⛈ §bUnobtrusive Weather §8[v1.5].zip"
-hash = "84b8c0a707ea11bda66ddc39cb03191bcef8bae0a829195898c905dda43e96c8"
 
 [[files]]
 file = "servers.dat"
@@ -5119,20 +5114,20 @@ file = "servers.dat_old"
 hash = "faab3f414beda9a11f17a1f2c7f03c1978eab2a85c6da354a9f08877207123e1"
 
 [[files]]
-file = "shaderpacks/ComplementaryReimagined_r5.7.1.zip"
-hash = "24a20634a7832d422d3cd5023be16829f26840e25c69404dd418306ea79f63f0"
-
-[[files]]
-file = "shaderpacks/ComplementaryReimagined_r5.7.1.zip.txt"
-hash = "67c931940f9a303b25b85c068425b4cb620c1a9dfa3fb6779b5b2521d8204a9e"
-
-[[files]]
 file = "shaderpacks/Eclipse.zip"
 hash = "dc59a009a99e41a387087c98a4ff5209178230c7d75c3f5371764319d864705c"
 
 [[files]]
 file = "shaderpacks/Eclipse.zip.txt"
-hash = "b9881bd65c121531a913086d0e8903cd5cb0f3b0824a549e69174be4f59cb5b0"
+hash = "22216a815b6dd9a691e426d2ee12668859d68eb0514906011974b3eca2098106"
+
+[[files]]
+file = "shaderpacks/NEAS Snow.zip"
+hash = "0f9326e4fcd98c08b597bca9f22037a9863160c55770560d2bcc4833e3bd4b37"
+
+[[files]]
+file = "shaderpacks/NEAS Snow.zip.txt"
+hash = "5cbf9bcb6f3fbb1753c37322b2215ddb11ff547c0f538dac3806d97dbdc6cf76"
 
 [[files]]
 file = "usercache.json"

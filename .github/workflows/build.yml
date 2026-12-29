@@ -24,6 +24,9 @@ jobs:
           tag_name: latest
           name: "Latest Build"
           files: modpack.zip
-          body: "Автоматическая сборка модпака. Обновлено: ${{ github.event.head_commit.timestamp }}"
+          body: |
+            Автоматическая сборка модпака. Обновлено: ${{ github.event.head_commit.timestamp }}
+
+            NEAS Snow is based on [Complementary Reimagined by EminGT and Complementary Development](https://www.complementary.dev/). Shaders are off by default.
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
