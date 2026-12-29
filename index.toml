@@ -4696,8 +4696,8 @@ hash = "6ad3a07f305436daf07308665c39afa809d89c7c2f7ca4f2cc73160d51553b37"
 metafile = true
 
 [[files]]
-file = "mods/neas-shop-0.3.2.jar"
-hash = "75042144e181545771600f62933ed066cf71069a8065aa3afaf6661c628b83e0"
+file = "mods/neas-shop-0.3.4.jar"
+hash = "3100350f8382de63ea96b53e8d469034e4719d0c9403b75527c6e39079c2ede8"
 
 [[files]]
 file = "mods/neas-winter-0.1.1.jar"
