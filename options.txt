@@ -48,7 +48,7 @@ mouseSensitivity:0.5
 damageTiltStrength:0.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:["vanilla","file/Fancy Crops v1.3.zip","file/enchant icons 1.21 v1.3.zip","file/Compact Font.zip","fabric","$polymer-resources","crittersandcompanions:friendlyart","file/FreshAnimations_v1.10.4.zip","file/Gentler Weather Sounds 2.2.0.zip","file/Semos Animation Lib 1.1.5.zip","mythicupgrades:32x","minecraft:supporteatinganimation","vinery:bushy_leaves"]
+resourcePacks:["vanilla","file/Fancy Crops v1.3.zip","file/Overlay’s§7.zip","file/enchant icons 1.21 v1.3.zip","file/Compact Font.zip","fabric","$polymer-resources","crittersandcompanions:friendlyart","file/FreshAnimations_v1.10.4.zip","file/Gentler Weather Sounds 2.2.0.zip","file/Semos Animation Lib 1.1.5.zip","mythicupgrades:32x","minecraft:supporteatinganimation","vinery:bushy_leaves"]
 incompatibleResourcePacks:["file/Compact Font.zip","additionalstructures","animalgarden_alligatorgar","animalgarden_bullshark","appleskin","armoroftheages","badoptimizations","brewinandchewin","do_a_barrel_roll","entity_model_features","entity_texture_features","inventory_particles","jei","moogs_structures","mossylib","mr_vanilla_backpacks","mvs","naturally_trimmed","particle_effects","replaymod","subtle_effects","terrablender","trimmable_tools","wardentools","worldedit","xaerolib","xaerominimap","yet_another_config_lib_v3"]
 lastServer:
 lang:en_us

@@ -5022,7 +5022,7 @@ hash = "3199c7c7d167a721326feea403bbf98fa0599ecf9e5875ba83efeabb93a6cbbb"
 
 [[files]]
 file = "options.txt"
-hash = "fb25d7e3ad387bdf1b66692dafc8e9c3b50c1799c15258af93e82db2274a6e12"
+hash = "7aaff16d9fac75f8f2d3ba0dae05d71088e33fdf8b9a61a55d8f81c1a92d179c"
 
 [[files]]
 file = "polymer/resource_pack.zip"
@@ -5035,6 +5035,10 @@ hash = "12f9afffa0e4a08f814d632526160d9b6812ccc6dda7c398c557b6f08f2779dd"
 [[files]]
 file = "resourcepacks/Compact Font.zip"
 hash = "0f6366d0a9199d08ae449ea2520091c87325683a13cf890af7516763b860f207"
+
+[[files]]
+file = "resourcepacks/Overlay’s§7.zip"
+hash = "90bedda706041faca1ac7ca641105dbe9e8e691c4f77af61010b766a6e291636"
 
 [[files]]
 file = "resourcepacks/SPBR-16_2.zip"

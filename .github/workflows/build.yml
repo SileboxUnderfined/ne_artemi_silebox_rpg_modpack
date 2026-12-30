@@ -27,6 +27,8 @@ jobs:
           body: |
             Автоматическая сборка модпака. Обновлено: ${{ github.event.head_commit.timestamp }}
 
+            [Overlay’s v13](https://www.curseforge.com/minecraft/texture-packs/overlay-s) by Kane is included unchanged under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
+
             Winter Reimagined is based on [Complementary Reimagined by EminGT and Complementary Development](https://www.complementary.dev/). Shaders are off by default.
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
